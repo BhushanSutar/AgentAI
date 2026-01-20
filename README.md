@@ -64,7 +64,8 @@ CrewAI_Project/
 └── README.md
 ````
 
-Author:
-Bhushan Sutar
-Aspiring AI Engineer | GenAI & Agentic AI
-Focused on building production-grade AI systems
+## 👨‍💻 Author
+
+**Bhushan Sutar**  
+Aspiring AI Engineer specializing in **Generative AI** and **Agentic AI systems**.  
+Focused on building **scalable, production-grade AI applications** with real-world impact.
