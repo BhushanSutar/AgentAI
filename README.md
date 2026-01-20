@@ -40,23 +40,29 @@ This project demonstrates **agent orchestration, task decomposition, and LLM rou
 
 ## 🏗️ Project Structure
 
+```text
 CrewAI_Project/
 │
 ├── agents/
-│ ├── researcher.py
-│ ├── analyst.py
-│ └── writer.py
+│   ├── __init__.py
+│   ├── researcher.py
+│   ├── analyst.py
+│   └── writer.py
 │
 ├── tasks/
-│ ├── research_task.py
-│ ├── analysis_task.py
-│ └── writing_task.py
+│   ├── __init__.py
+│   ├── research_task.py
+│   ├── analysis_task.py
+│   └── writing_task.py
 │
 ├── config/
-│ └── llm.py
+│   ├── __init__.py
+│   └── llm.py
 │
 ├── main.py
-└── requirements.txt
+├── requirements.txt
+└── README.md
+````
 
 Author:
 Bhushan Sutar
